@@ -1,0 +1,19 @@
+.line-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.connection-line {
+  stroke: #667eea;
+  stroke-width: 3;
+  transition: stroke 0.2s ease;
+}
+
+.drag-line {
+  stroke: #667eea;
+  stroke-width: 3;
+  opacity: 0.7;
+}

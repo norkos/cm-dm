@@ -1,0 +1,53 @@
+.match-item {
+  background: white;
+  border: 3px solid #4a5568;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2d3748;
+  text-align: center;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  user-select: none;
+}
+
+.match-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  border-color: #667eea;
+}
+
+.match-item-selected {
+  background: #e6f3ff;
+  border-color: #667eea;
+  border-width: 4px;
+  transform: scale(1.05);
+}
+
+.match-item-connected {
+  background: #f0f0f0;
+  border-color: #a0aec0;
+}
+
+.match-item-correct {
+  background: #c6f6d5;
+  border-color: #48bb78;
+  color: #22543d;
+}
+
+.match-item-wrong {
+  background: #fed7d7;
+  border-color: #f56565;
+  color: #742a2a;
+}
+
+.match-item-text {
+  display: block;
+}
