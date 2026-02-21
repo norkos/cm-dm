@@ -235,7 +235,7 @@ function generateAdvancedQuestions(count: number = 9): ConversionQuestion[] {
 /**
  * Shuffle array using Fisher-Yates algorithm
  */
-function shuffleArray<T>(array: T[]): T[] {
+function shuffleArray(array: ConversionQuestion[]): ConversionQuestion[] {
   const shuffled = [...array];
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));

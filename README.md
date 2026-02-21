@@ -84,26 +84,57 @@ npm run dev -- --port 5174
 
 For a detailed comparison of both implementations, see: [COMPARISON.md](./COMPARISON.md)
 
-## 🔗 GitHub Repository
+## 🧪 Automated Testing
 
-This is a single GitHub repository containing both applications:
-- **Repository:** [https://github.com/yourusername/cm-dm](https://github.com/yourusername/cm-dm)
+The project includes an automated testing agent located in `testing-agent-chatgtp/` that can play and test the game automatically.
 
-> **Note:** Update the GitHub repository URL above with your actual repository link once you've created it on GitHub.
+### Testing Agent Features
 
-### Setting Up This Repository
+- ✅ Tests Beginners mode (8 questions)
+- ✅ Tests Advanced mode (9 questions)
+- ✅ Tests New Game button functionality
+- ✅ Tests drag and drop interactions
+- ✅ Validates question/answer matching
+- ✅ Checks game completion modal
+- ✅ Generates test reports
 
-To initialize this repository:
+### Running Tests
 
-```bash
-# In the cm-dm directory (root of this repo)
-git init
-git add .
-git commit -m "Initial commit: Dual implementation of unit conversion game"
-# Create repository on GitHub, then:
-git remote add origin https://github.com/yourusername/cm-dm.git
-git push -u origin main
-```
+1. Make sure the game is running on `http://localhost:5173/`:
+   ```bash
+   cd cursor-app
+   npm run dev
+   ```
+
+2. Navigate to the testing agent directory:
+   ```bash
+   cd testing-agent-chatgtp
+   ```
+
+3. Install testing dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Run all tests:
+   ```bash
+   npm test
+   ```
+
+5. Or test specific modes:
+   ```bash
+   npm run test:beginners  # Test only Beginners mode
+   npm run test:advanced   # Test only Advanced mode
+   npm run test:all        # Run all tests
+   ```
+
+The testing agent uses Playwright to automate browser interactions and will:
+- Open a browser window (visible by default for debugging)
+- Automatically interact with the game UI
+- Test matching functionality
+- Print detailed test results
+
+For more information, see `testing-agent-chatgtp/README.md`.
 
 ## 🛠️ Technology Stack
 

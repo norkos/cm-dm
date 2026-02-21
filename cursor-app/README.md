@@ -133,6 +133,62 @@ This game teaches:
 - Problem-solving through trial and error
 - Visual-spatial reasoning through matching
 
+## Testing
+
+The project includes comprehensive unit tests using Vitest and React Testing Library.
+
+### Running Tests
+
+Run all tests:
+```bash
+npm test
+```
+
+Run tests in watch mode:
+```bash
+npm test -- --watch
+```
+
+Run tests with UI:
+```bash
+npm run test:ui
+```
+
+Generate test coverage:
+```bash
+npm run test:coverage
+```
+
+### Test Structure
+
+Tests are organized in `__tests__` directories:
+
+- **`src/utils/__tests__/conversions.test.ts`**: Tests for conversion logic and question generation
+  - Unit conversion functions
+  - Question generation validation
+  - Difficulty mode testing
+  
+- **`src/components/__tests__/QuestionCard.test.tsx`**: Tests for question card component
+  - Rendering and display
+  - Selection state
+  - Match state
+  - Click interactions
+
+- **`src/components/__tests__/AnswerCard.test.tsx`**: Tests for answer card component
+  - Rendering and display
+  - Selection state
+  - Match state
+  - Click interactions
+
+### Test Coverage
+
+The test suite covers:
+- ✅ All unit conversion functions (mm, cm, dm, m, km)
+- ✅ Question generation for both difficulty modes
+- ✅ Component rendering and state management
+- ✅ User interactions (clicks, selections)
+- ✅ Edge cases and validation
+
 ## Browser Support
 
 Works on all modern browsers:

@@ -203,12 +203,65 @@ Lines recalculate on:
 
 The system uses React refs to track DOM elements and `useEffect` hooks to update on changes.
 
+## Testing
+
+The project includes comprehensive unit tests using Vitest and React Testing Library.
+
+### Running Tests
+
+Run all tests:
+```bash
+npm test
+```
+
+Run tests in watch mode:
+```bash
+npm test -- --watch
+```
+
+Run tests with UI:
+```bash
+npm run test:ui
+```
+
+Generate test coverage:
+```bash
+npm run test:coverage
+```
+
+### Test Structure
+
+Tests are organized in `__tests__` directories:
+
+- **`src/game/__tests__/units.test.ts`**: Tests for unit conversion and number formatting
+  - All unit conversion functions (mm, cm, dm, m, km)
+  - Number formatting (integers, decimals, trailing zeros)
+  - Edge cases and validation
+
+- **`src/game/__tests__/generator.test.ts`**: Tests for puzzle generation
+  - Round generation for both difficulty levels
+  - Puzzle uniqueness and validation
+  - Answer option mapping
+  - Child-friendly result validation
+
+### Test Coverage
+
+The test suite covers:
+- ✅ All unit conversion functions
+- ✅ Number formatting logic
+- ✅ Puzzle generation for Easy and Hard modes
+- ✅ Answer option generation and shuffling
+- ✅ Validation rules (child-friendly ranges, uniqueness)
+- ✅ Edge cases and error handling
+
 ## Technologies Used
 
 - **React 18**: UI framework
 - **TypeScript**: Type safety
 - **Vite**: Build tool and dev server
 - **CSS**: Styling (no external CSS framework)
+- **Vitest**: Testing framework
+- **React Testing Library**: Component testing utilities
 
 ## License
 

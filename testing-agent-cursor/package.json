@@ -1,0 +1,19 @@
+{
+  "name": "testing-agent-chatgtp",
+  "version": "1.0.0",
+  "description": "Automated testing agent for unit conversion matching game",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "test:beginners": "node index.js --mode beginners",
+    "test:advanced": "node index.js --mode advanced",
+    "test:all": "node index.js --mode all"
+  },
+  "keywords": ["testing", "automation", "game"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
